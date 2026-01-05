@@ -123,37 +123,6 @@ SOAP:    3245 bytes ████████████████████
 | REST | 520 users | 495 RPS | 3.87% |
 | SOAP | 380 users | 210 RPS | 7.85% |
 
-## 📁 Project Structure
-
-```
-api-comparison/
-│
-├── services/
-│   ├── rest-api/              # Spring Boot REST implementation
-│   ├── soap-api/              # Spring WS SOAP implementation
-│   ├── graphql-api/           # Apollo GraphQL implementation
-│   └── grpc-api/              # gRPC Protocol Buffers implementation
-│
-├── tests/
-│   ├── k6/                    # k6 load test scripts
-│   ├── locust/                # Locust test scenarios
-│   └── results/               # Test results and reports
-│
-├── monitoring/
-│   ├── prometheus/            # Prometheus configuration
-│   ├── grafana/               # Grafana dashboards
-│   └── jaeger/                # Distributed tracing
-│
-├── docs/
-│   ├── comparison-report.md   # Detailed analysis report
-│   ├── decision-framework.md  # Technology selection guide
-│   └── api-documentation/     # API specs for each technology
-│
-├── docker-compose.yml         # Docker orchestration
-├── run-tests.sh              # Test automation script
-└── README.md                 # This file
-```
-
 ## 🛠️ Technologies Used
 
 ### Backend Implementations
